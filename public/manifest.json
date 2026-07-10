@@ -1,0 +1,25 @@
+{
+  "name": "NEET Compass Study Hub",
+  "short_name": "NEET Compass",
+  "description": "Comprehensive preparation and counselling guide for NEET & JEE Main aspirants, featuring interactive PYQs, mock tests, college predictors, and AI assistance.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F172A",
+  "theme_color": "#6366F1",
+  "categories": ["education", "medical", "productivity"],
+  "icons": [
+    {
+      "src": "/icon-192.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

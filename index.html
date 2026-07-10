@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEET Compass - Study & Counselling Hub</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#6366F1" />
+    <link rel="icon" type="image/jpeg" href="/icon-192.jpg" />
+  </head>
+  <body class="bg-[#0F172A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/sw.js")
+            .then((reg) => console.log("PWA Service Worker registered successfully:", reg.scope))
+            .catch((err) => console.error("PWA Service Worker registration failed:", err));
+        });
+      }
+    </script>
+  </body>
+</html>
+

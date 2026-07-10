@@ -1,0 +1,6 @@
+{
+  "name": "NEET Compass",
+  "description": "Comprehensive preparation and counselling guide for NEET & JEE Main aspirants, featuring interactive PYQs, mock tests, college predictors, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
